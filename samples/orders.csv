@@ -1,0 +1,12 @@
+order_id,customer,amount,currency,date
+1001,Ada Shop,120.00,GBP,2026-12-01
+1002,Brook Ltd,80.00,GBP,2026-12-01
+1003,Cole & Co,45.50,GBP,2026-12-02
+1004,Dune Cafe,50.00,GBP,2026-12-02
+1005,Elm Studio,33.333,GBP,2026-12-03
+1006,Fern Books,19.99,GBP,2026-12-03
+1007,Glen Tools,"1,200.00",GBP,2026-12-04
+1008,Hale Print,15.00,GBP,2026-12-04
+1008,Hale Print,15.00,GBP,2026-12-04
+1009,Iris Tea,1000,JPY,2026-12-05
+1010,Juno Lab,not-a-number,GBP,2026-12-05
